@@ -43,7 +43,7 @@ const PORTFOLIO = {
       period: "2025",
       title: "Anggota HMPS Informatika",
       place: "HIMPUNAN MAHASISWA PROGRAM STUDI (HMPS) INFORMATIKA",
-    }
+    },
     {
       period: "01 Maret - 30 April 2023",
       title: "Desain Media Sosial",
