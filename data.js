@@ -44,6 +44,11 @@ const PORTFOLIO = {
       title: "Anggota HMPS Informatika",
       place: "HIMPUNAN MAHASISWA PROGRAM STUDI (HMPS) INFORMATIKA",
     }
+    {
+      period: "01 Maret - 30 April 2023",
+      title: "Desain Media Sosial",
+      place: "PT MULTI TEKNO ITKONTAMA - SMKS TIARA AKSARA",
+    }
   ],
   projects: [
   {
